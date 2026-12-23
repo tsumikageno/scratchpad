@@ -7,6 +7,12 @@ git switch feat/
 npm test
 npm run check
 ```
+--
+
+```bash
+cd ..\mystreamtv
+node ..\devkit-cli\bin\devkit.js start
+```
 
 ---
 
