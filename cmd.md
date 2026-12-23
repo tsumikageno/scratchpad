@@ -7,7 +7,7 @@ git switch feat/
 npm test
 npm run check
 ```
---
+---
 
 ```bash
 cd ..\mystreamtv
